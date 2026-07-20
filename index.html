@@ -1,60 +1,123 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="robots" content="index,follow">
-  <meta name="description" content="Maintained public mirror and site-location page for the Dewey Green Info Hub.">
-  <link rel="canonical" href="https://mrrosser.github.io/dewey-green-info-hub/">
-  <meta property="og:title" content="Dewey Green Info Hub - Public Mirror">
-  <meta property="og:description" content="Maintained public mirror and site-location page for the Dewey Green Info Hub.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://mrrosser.github.io/dewey-green-info-hub/">
-  <title>Dewey Green Info Hub - Public Mirror</title>
-  <link rel="stylesheet" href="style.css">
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "WebSite",
-    "name": "Dewey Green Info Hub Public Mirror",
-    "url": "https://mrrosser.github.io/dewey-green-info-hub/"
-  }
-  </script>
+    <meta charset="UTF-8">
+    <link rel="icon" type="image/svg+xml" href="assets/site-icon.svg">
+    <meta property="og:title" content="Dewey Green Info Hub - Review Status">
+    <meta property="og:description"
+        content="A status page for factual material currently withdrawn pending source review and named approval.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://mrrosser.github.io/dewey-green-info-hub/">
+    <meta property="og:image" content="https://mrrosser.github.io/dewey-green-info-hub/assets/site-icon.svg">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="A status page for factual material currently withdrawn pending source review and named approval.">
+    <meta name="robots" content="index,follow">
+    <link rel="canonical" href="https://mrrosser.github.io/dewey-green-info-hub/">
+    <title>Dewey Green Info Hub - Review Status</title>
+    <link rel="stylesheet" href="style.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "Dewey Green Info Hub",
+      "url": "https://mrrosser.github.io/dewey-green-info-hub/",
+      "description": "A status page for factual material currently withdrawn pending source review and named approval."
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Dewey Green Info Hub",
+          "item": "https://mrrosser.github.io/dewey-green-info-hub/"
+        }
+      ]
+    }
+    </script>
 </head>
+
 <body>
-  <header class="site-header">
-    <a class="brand" href="./">Dewey Green Info Hub</a>
-    <nav>
-      <a href="latest-articles.html">Approved Publications</a>
-      <a href="https://dewey-green-hub.netlify.app/">Primary Site</a>
-    </nav>
-  </header>
 
-  <main>
-    <section class="hero">
-      <p class="eyebrow">Maintained Site Location</p>
-      <h1>Dewey Green Info Hub Public Mirror</h1>
-      <p>This page identifies a maintained location for the Dewey Green Info Hub. It does not independently verify biographical, legal, business, or achievement claims.</p>
-      <div class="actions">
-        <a class="button" href="https://dewey-green-hub.netlify.app/">Open Primary Site</a>
-        <a class="button secondary" href="latest-articles.html">View Approval Index</a>
-      </div>
-    </section>
+    <header class="header">
+        <div class="container header-inner">
+            <a href="index.html" class="brand">Dewey Green</a>
+            <nav class="nav">
+                <a href="about.html" class="nav-link">About</a>
+                <a href="latest-articles.html" class="nav-link">Articles</a>
+                <a href="profiles.html" class="nav-link">Site Locations</a>
+                <a href="references.html" class="nav-link">References</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </nav>
+        </div>
+    </header>
 
-    <section class="grid" aria-label="Site links">
-      <a class="card" href="https://dewey-green-hub.netlify.app/editorial-policy.html">
-        <span>Editorial Policy</span>
-        Read the sourcing, review, correction, and approval standard used by the primary site.
-      </a>
-      <a class="card" href="latest-articles.html">
-        <span>Approved External Publications</span>
-        Only exact content versions with a current recorded promotion approval may appear here.
-      </a>
-    </section>
-  </main>
+    <main>
+        <section class="section">
+            <div class="container">
+                <h1>Editorial Review Status</h1>
+                <p>No factual reference packet or off-site publication is currently approved for presentation here.
+                    Former factual pages remain withdrawn while sources, claim mappings, and named approvals are checked.</p>
 
-  <footer>
-    <p>Primary site: <a href="https://dewey-green-hub.netlify.app/">dewey-green-hub.netlify.app</a>.</p>
-  </footer>
+                <div class="grid">
+
+                    <article class="card">
+                        <h3>Former Factual Pages Under Review</h3>
+                        <p>Biography, regional-context, and legal-timeline pages have been withdrawn and excluded
+                            from indexing pending claim-level sourcing and named approval. The current standard is
+                            described in the <a href="editorial-policy.html">editorial policy</a>.</p>
+                    </article>
+
+                    <a href="latest-articles.html" class="card-link">
+                        <article class="card">
+                            <h3>External Publication Review</h3>
+                            <p>No off-site publication is currently approved for listing. This page remains empty until a signed decision backend and exact remote-content receipt are available.</p>
+                        </article>
+                    </a>
+
+                    <a href="profiles.html" class="card-link">
+                        <article class="card">
+                            <h3>Site Locations</h3>
+                            <p>Published locations for this information site and its maintained mirror.</p>
+                        </article>
+                    </a>
+
+                    <a href="https://dewey-green-hub.netlify.app/" class="card-link" target="_blank"
+                        rel="noopener">
+                        <article class="card">
+                            <h3>Primary Site</h3>
+                            <p>The canonical Netlify location for this information site's current review status.</p>
+                        </article>
+                    </a>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-links">
+                <a href="editorial-policy.html">Editorial Policy</a>
+                <a href="latest-articles.html">Latest Articles</a>
+                <a href="profiles.html">Site Locations</a>
+                <a href="https://dewey-green-hub.netlify.app/" target="_blank" rel="noopener">Primary Site</a>
+                <a href="how-we-work.html">How This Site Is Made</a>
+                <a href="contact.html">Contact/Correction Status</a>
+            </div>
+            <div class="disclaimer">
+                <p>&copy; 2026 Dewey Green Info Hub. All rights reserved.</p>
+                <p>This is an editorial status site, not an official record. It is not affiliated with a government agency
+                    or news organization.</p>
+            </div>
+        </div>
+    </footer>
+
 </body>
+
 </html>
